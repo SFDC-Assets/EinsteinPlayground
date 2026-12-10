@@ -133,3 +133,5 @@ Thanks to [Mike Brosseau](https://github/mbrosseau), [René Winkelmeyer](https:/
 The Playground is updated and enhanced on a time-available basis.  We would love to hear your ideas for what else could be done.  Feel free to submit Issues on this repo.
 
 But better still, we would love to see your contributions!  Reach out if you have some ideas.  If you are a coder, fork it and send a pull request.
+
+Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines, and note that this project is licensed under the [Apache License 2.0](LICENSE.txt).
